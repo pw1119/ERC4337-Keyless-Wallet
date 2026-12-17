@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+contracts/node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+contracts/artifacts/
+contracts/cache/
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+*.pem
+*.key
+*.p12
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Graduation thesis and local docs (not part of this repository)
+*.docx
+文档/
+generate_thesis.py
+generate_diagrams.py
+
+# Third-party reference project (excluded; see README Credits)
+zk-ecdsAA-main/
+
+# Local AI tooling
+.claude/
+.workbuddy/
+AGENTS.md
+CLAUDE.md

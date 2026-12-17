@@ -1,0 +1,25 @@
+{
+  "name": "anonaa-contracts",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network gethdev",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:paymaster": "npx hardhat run scripts/deploy-paymaster.js --network gethdev",
+    "deploy:paymaster:local": "npx hardhat run scripts/deploy-paymaster.js --network localhost",
+    "deploy:mock-account": "npx hardhat run scripts/deploy-mock-account.js --network gethdev",
+    "deploy:mock-account:local": "npx hardhat run scripts/deploy-mock-account.js --network localhost",
+    "deploy:demo-smart-account": "npx hardhat run scripts/deploy-demo-smart-account.js --network gethdev",
+    "deploy:demo-smart-account:local": "npx hardhat run scripts/deploy-demo-smart-account.js --network localhost",
+    "debug:demo-smart-account": "npx hardhat run scripts/debug-demo-smart-account.js"
+  },
+  "devDependencies": {
+    "hardhat": "^2.19.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "ethers": "^6.9.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "4.9.6",
+    "@account-abstraction/contracts": "0.6.0"
+  }
+}

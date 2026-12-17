@@ -1,0 +1,111 @@
+{
+  "network": {
+    "chainId": 887766,
+    "name": "geth-dev"
+  },
+  "deployer": "0x1Be31A94361a391bBaFB2a4CCd704F57dc04d4bb",
+  "contracts": {
+    "entryPoint": "0x7861D672A0973d1f8465Cf02Fba9A6B1171A715b",
+    "ultraVerifier": "0xe3E872b3BB52605fcD765E1606d1315CD02AfA2E",
+    "ownershipVerifier": "0xe3E872b3BB52605fcD765E1606d1315CD02AfA2E",
+    "recoveryVerifier": "0x004817E13Df00F32e28bF86974297Eef38Ce1C24",
+    "inheritanceVerifier": "0x9E38e92eA88Dc9DeD9706668E9dbDF47647a90c5",
+    "accountFactory": "0x81BEb83d0322BB52F29EAbA2b54f0f085e2516B6",
+    "paymaster": "0x10AA379Abc411bfAd43A263f58c785d3c47df8E7",
+    "zkECDSAAImpl": "0x77c341296019B6CF6ca799ea80B57C3c837a86CF",
+    "smartAccount": "0xEAcA65b4d11dB9F939279ED6808f9E49b67705fC",
+    "demoVerifier": "0xA3Ec81E1Aa1956d64434a20A633Dda94cAAA138E",
+    "demoSmartAccount": "0xe457b8E2B3E85F9019fde90ce2fF78785Deb492B",
+    "mock4337Account": "0x88DE7C295C5c65A216C67278b4cCc5252f6A0238"
+  },
+  "roles": {
+    "owner": {
+      "address": "0x1Be31A94361a391bBaFB2a4CCd704F57dc04d4bb",
+      "hash": "0xfdc65e3a765e6c70c852033e6b5106f80ffb601553ba518b653c8a01983776c5"
+    },
+    "guardian1": {
+      "address": "0x41D0399A2002c6DAFB0C00Ce4E3aFdC3D8E53660",
+      "hash": "0xc40cfc3dfee27488ca40d42250a7e567a0813223e526e421cc56c3505562680a"
+    },
+    "guardian2": {
+      "address": "0x5c70e5A09D39F2bcCBa968c7f6e0d64E7e742d63",
+      "hash": "0x845ad9b29ab43832a31261fdf084d656b4219b0e14fb41de54c3cf11e1f6527b"
+    },
+    "guardian3": {
+      "address": "0x83d0066B956aD53CA640B3446A87eF8c26CDEf97",
+      "hash": "0x59da39d6640046d7de1917fd3f015eedae915cd96c66c034b1ab0fa52bdd96fe"
+    },
+    "beneficiary": {
+      "address": "0xB9be241549418558776f510CB9167673CaEaF4C0",
+      "hash": "0x3e87da886f563c1f526d9d7ce919277a671e7a45f978ea1053ca127c6c37fc54"
+    }
+  },
+  "config": {
+    "threshold": 2,
+    "pendingPeriod": 300,
+    "salt": 0
+  },
+  "deployedAt": "2026-11-02T11:24:22.064Z",
+  "demoSmartAccount": {
+    "address": "0xe457b8E2B3E85F9019fde90ce2fF78785Deb492B",
+    "ownershipVerifier": "0xA3Ec81E1Aa1956d64434a20A633Dda94cAAA138E",
+    "recoveryVerifier": "0xA3Ec81E1Aa1956d64434a20A633Dda94cAAA138E",
+    "inheritanceVerifier": "0xA3Ec81E1Aa1956d64434a20A633Dda94cAAA138E",
+    "ownerHash": "0xfdc65e3a765e6c70c852033e6b5106f80ffb601553ba518b653c8a01983776c5",
+    "guardians": [
+      "0xc40cfc3dfee27488ca40d42250a7e567a0813223e526e421cc56c3505562680a",
+      "0x845ad9b29ab43832a31261fdf084d656b4219b0e14fb41de54c3cf11e1f6527b",
+      "0x59da39d6640046d7de1917fd3f015eedae915cd96c66c034b1ab0fa52bdd96fe"
+    ],
+    "threshold": 2,
+    "pendingPeriod": 300,
+    "beneficiaryHash": "0x3e87da886f563c1f526d9d7ce919277a671e7a45f978ea1053ca127c6c37fc54",
+    "salt": "4337",
+    "fundAmount": "1",
+    "depositAmount": "2",
+    "recoveryTimelock": 300,
+    "deployedAt": "2026-11-02T11:26:28.243Z"
+  },
+  "mock4337Account": {
+    "address": "0x88DE7C295C5c65A216C67278b4cCc5252f6A0238",
+    "fundAmount": "1",
+    "depositAmount": "2",
+    "deployedAt": "2026-11-02T11:26:46.165Z"
+  },
+  "real": {
+    "account": "0xeC3EcF82E7417d534b2555e40E2982A8EFe3A454",
+    "factory": "0xfe5d2Fa9e142C49B4689BE30e6A79Db24A55b7fd",
+    "implementation": "0x385DD6592e215f9b0630F3a3CEc6f265C7537C70",
+    "ownershipVerifier": "0xea3A6be5Bf2acB81aF854FB5BE12EdFB6fA75A5B",
+    "recoveryVerifier": "0x5A6f4C097499c18BAE3825288C7CF05e4cF68c26",
+    "inheritanceVerifier": "0x2e0fdf998c78098B7a7ACB8DB65452F84EC690Ec",
+    "owner": {
+      "address": "0x1Be31A94361a391bBaFB2a4CCd704F57dc04d4bb",
+      "hash": "0x2a7eee18a56fda0171ba46f623d498a00b6f6ff2ce217555342dbe7a9460cb22"
+    },
+    "guardians": [
+      {
+        "address": "0x41D0399A2002c6DAFB0C00Ce4E3aFdC3D8E53660",
+        "hash": "0x253baaa8eb54c67b04a3de87a060b235cb435dae0008ac792d12572e3edabf46"
+      },
+      {
+        "address": "0x5c70e5A09D39F2bcCBa968c7f6e0d64E7e742d63",
+        "hash": "0x13a2e59c0accebf2945f74682e684f9f043055051dbc1bd0fc286c7ee1de8a7c"
+      },
+      {
+        "address": "0x83d0066B956aD53CA640B3446A87eF8c26CDEf97",
+        "hash": "0x2e2761f6eb4a716022f7b71ae24dd8bd4589066b9d728059cb4c7e7449c7858d"
+      }
+    ],
+    "beneficiary": {
+      "address": "0xd34e3AC5d30D92C7b13fdb591FA41F00d9B4CB67",
+      "hash": "0x0b56bee9eecd5af99dfba06be657f0bf1cde3447f1802a22201b87052ef6e5bc"
+    },
+    "threshold": 2,
+    "pendingPeriod": 300,
+    "salt": "0x4338",
+    "fundAmount": "1",
+    "depositAmount": "1",
+    "deployedAt": "2026-11-03T05:54:58.271Z"
+  }
+}
